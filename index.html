@@ -75,12 +75,23 @@ footer{background:var(--navy);color:#c7d0e0;padding:36px 24px;text-align:center;
 footer a{color:#fff;text-decoration:none}
 footer a:hover{text-decoration:underline}
 @media(max-width:820px){.hero{grid-template-columns:1fr;padding:40px 0 32px}.hero h1{font-size:2.05rem}header{padding:14px 16px}.nav{gap:10px}nav{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}nav a{margin-left:0;font-size:.9rem}.nav .cta{margin-left:0;padding:8px 16px}main{padding:0 18px 56px}.policy{padding:24px}.contact-box{padding:32px 22px}}
+
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-top:14px}
+.faq summary{font-weight:700;cursor:pointer;font-size:1.02rem}
+.faq details p{color:var(--muted);margin-top:10px}
+.compare{width:100%;border-collapse:collapse;margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.compare th,.compare td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--line);font-size:.97rem}
+.compare th{background:var(--navy);color:#fff}
+.compare td:first-child{font-weight:600}
+.compare .us{background:#fff7e6;font-weight:700}
+.industries{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.industries span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.93rem}
 </style>
 </head>
 <body>
 <header>
   <div class="nav">
-    <div class="brand">Skill Forge <span>Creative</span></div>
+    <div class="brand"><img src="logo.webp" alt="Skill Forge Creative logo" style="width:38px;height:38px;border-radius:9px;vertical-align:-11px;margin-right:10px">Skill Forge <span>Creative</span></div>
     <nav>
       <a href="#services">Services</a>
       <a href="#how">How it works</a>
@@ -161,6 +172,39 @@ footer a:hover{text-decoration:underline}
         <p class="note">Domain and hosting arrangements are agreed with you before work begins.</p>
       </div>
     </div>
+  </section>
+
+
+  <section id="industries">
+    <h2>Who we build for</h2>
+    <p class="lead">Local service businesses where every call and booking counts.</p>
+    <div class="industries">
+      <span>🦷 Dental &amp; Orthodontics</span><span>✨ Med Spas &amp; Aesthetics</span><span>🏠 Roofing</span><span>🔧 HVAC &amp; Plumbing</span><span>⚖️ Law Firms</span><span>💇 Salons &amp; Barbers</span><span>🏋️ Gyms &amp; Fitness</span><span>🍽️ Restaurants &amp; Cafes</span><span>🚗 Auto Services</span><span>🏡 Real Estate</span>
+    </div>
+  </section>
+
+  <section id="compare">
+    <h2>How we compare</h2>
+    <p class="lead">The same website, three very different ways to pay for it.</p>
+    <table class="compare">
+      <tr><th></th><th>Traditional agency</th><th>DIY website builder</th><th>Skill Forge Creative</th></tr>
+      <tr><td>Upfront cost</td><td>$2,000–$10,000+</td><td>$0</td><td class="us">$0 on Website Plan</td></tr>
+      <tr><td>Monthly cost</td><td>Hosting + retainer extra</td><td>$16–$49 + your time</td><td class="us">$49, everything included</td></tr>
+      <tr><td>Who builds it</td><td>Agency team</td><td>You, alone</td><td class="us">We do, custom for your business</td></tr>
+      <tr><td>Updates &amp; maintenance</td><td>Billed by the hour</td><td>Your job, forever</td><td class="us">Included every month</td></tr>
+      <tr><td>See it before you commit</td><td>Rarely</td><td>Templates only</td><td class="us">Free preview first</td></tr>
+    </table>
+    <p class="note">Agency and builder figures are typical market ranges for a small-business website.</p>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2>Questions, answered</h2>
+    <details><summary>Do I see the website before I pay?</summary><p>Yes. We design a preview of your site first. You only start the Website Plan when you approve it — the first payment is due before the final build and launch.</p></details>
+    <details><summary>What does the $49/month include?</summary><p>Your custom website, hosting, SSL security, tap-to-call, WhatsApp button, booking form with instant lead alerts, and routine maintenance with small content updates every month.</p></details>
+    <details><summary>Is there a minimum term?</summary><p>Yes — the Website Plan has a 6-month minimum term, because the design and build are included with no upfront fee. After that, you can cancel anytime and it takes effect at the end of the billing period.</p></details>
+    <details><summary>Do I own the website?</summary><p>On the Website Plan the site is hosted and maintained for you while you subscribe. After at least 3 paid months you can buy it out for $297 minus what you have already paid (minimum $99). The one-time $297 build is yours outright.</p></details>
+    <details><summary>How fast can my site be live?</summary><p>Most sites launch within days of approval, not months. We confirm your timeline before we start.</p></details>
+    <details><summary>What do you need from me?</summary><p>Your business name, services, phone/WhatsApp number and any photos or logo you have. We handle the rest and check every detail with you before launch.</p></details>
   </section>
 
   <section id="contact">
